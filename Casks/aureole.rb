@@ -1,6 +1,6 @@
 cask "aureole" do
-  version "0.8.0"
-  sha256 "4e6c97352627d4fb08299e7d54081a0e8af1121735589ac931b869b066ddc925"
+  version "0.9.0"
+  sha256 "55a24dacbe5de5c1b41338343894086f33deee1662ac133bbd6d75a01dcd44e7"
 
   url "https://github.com/xiyoushiguang/aureole/releases/download/v#{version}/Aureole-#{version}.dmg"
   name "Aureole"
